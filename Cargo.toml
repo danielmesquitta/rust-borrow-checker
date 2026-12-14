@@ -1,0 +1,8 @@
+[package]
+name = "rust-borrow-checker"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Runnable examples of the borrow checker error E0502 and three ways to fix it."
+license = "MIT"
+publish = false
